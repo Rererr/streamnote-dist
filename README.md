@@ -1,12 +1,12 @@
 # StreamNote 配布リポジトリ
 
-[StreamNote](https://streamnote-licensing.kani-ra.workers.dev/) の配布物（Windows 向けインストーラと
+[StreamNote](https://streamnote.rererr.dev/) の配布物（Windows 向けインストーラと
 自動更新用マニフェスト）を公開するためのリポジトリです。**ソースコードは含まれていません。**
 
 ## ダウンロード
 
 インストール手順・動作環境は、公式サイトの
-**[ダウンロードページ](https://streamnote-licensing.kani-ra.workers.dev/download)** をご覧ください。
+**[ダウンロードページ](https://streamnote.rererr.dev/download)** をご覧ください。
 
 最新版のインストーラは [Releases](../../releases/latest) からも直接取得できます。
 
@@ -25,7 +25,7 @@
 ## お問い合わせ
 
 不具合の報告・ご質問は、公式サイトの
-[お問い合わせフォーム](https://streamnote-licensing.kani-ra.workers.dev/legal/contact) までお願いします。
+[お問い合わせフォーム](https://streamnote.rererr.dev/legal/contact) までお願いします。
 このリポジトリの Issue は受け付けていません。
 
 ---
